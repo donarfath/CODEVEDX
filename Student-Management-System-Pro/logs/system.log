@@ -1,0 +1,4 @@
+2026-07-22 11:14:54,943 - ERROR - [logger.py:34] - Error loading database: Expecting value: line 1 column 1 (char 0)
+2026-07-22 11:15:24,107 - INFO - [logger.py:29] - Admin 'admin' logged in successfully.
+2026-07-22 11:15:38,347 - INFO - [logger.py:29] - Application closed by user.
+2026-07-22 13:14:00,163 - ERROR - [logger.py:34] - Error loading database: Expecting value: line 1 column 1 (char 0)
