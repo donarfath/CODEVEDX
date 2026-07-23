@@ -1,2 +1,8 @@
 2026-07-22 13:49:02,699 - INFO - [logger.py:28] - Scanned directory successfully: /home/arfath/Documents/visual studio/CODEVEDX/Smart-File-Organizer-Data-Processing-System
 2026-07-22 13:49:12,156 - INFO - [logger.py:28] - Application closed.
+2026-07-23 16:32:34,000 - INFO - [logger.py:28] - Application closed.
+2026-07-23 17:35:31,455 - INFO - [logger.py:28] - Scanned directory successfully: /home/arfath/Downloads
+2026-07-23 17:35:57,685 - INFO - [logger.py:28] - Created backup at /home/arfath/Documents/visual studio/CODEVEDX/Smart-File-Organizer-Data-Processing-System/backups/backup_Downloads_20260723_173556
+2026-07-23 17:35:57,687 - INFO - [logger.py:28] - Organized 31 files in /home/arfath/Downloads
+2026-07-23 17:36:32,754 - INFO - [logger.py:28] - Duplicate scan completed for /home/arfath/Downloads
+2026-07-23 17:40:23,354 - INFO - [logger.py:28] - Application closed.

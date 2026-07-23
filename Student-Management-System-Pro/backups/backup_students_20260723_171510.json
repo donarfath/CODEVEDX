@@ -1,0 +1,51 @@
+{
+    "STU001": {
+        "student_id": "STU001",
+        "name": "Arfath E",
+        "age": 20,
+        "gender": "Male",
+        "email": "arfatheliyas2006@gmail.com",
+        "course": "B.E CSE",
+        "gpa": 0.3,
+        "attendance": 85.0,
+        "marks": {
+            "Physics": 75.0,
+            "MATHS": 85.0
+        }
+    },
+    "STU002": {
+        "student_id": "STU002",
+        "name": "Priya D",
+        "age": 21,
+        "gender": "Female",
+        "email": "priya@gmail.com",
+        "course": "B.E CSE",
+        "gpa": 0.0,
+        "attendance": 100.0,
+        "marks": {
+            "Physics": 85.0
+        }
+    },
+    "STU003": {
+        "student_id": "STU003",
+        "name": "NaveenKumar KK",
+        "age": 20,
+        "gender": "Male",
+        "email": "naveenkumarkk@gmail.com",
+        "course": "B.E CSE",
+        "gpa": 0.0,
+        "attendance": 100.0,
+        "marks": {}
+    },
+    "STU004": {
+        "student_id": "STU004",
+        "name": "Rahul K",
+        "age": 22,
+        "gender": "Male",
+        "email": "rahulk@gmail.com",
+        "course": "B.Tech AI/DS",
+        "gpa": 0.0,
+        "attendance": 100.0,
+        "marks": {}
+    }
+}

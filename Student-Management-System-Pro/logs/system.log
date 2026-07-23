@@ -2,3 +2,55 @@
 2026-07-22 11:15:24,107 - INFO - [logger.py:29] - Admin 'admin' logged in successfully.
 2026-07-22 11:15:38,347 - INFO - [logger.py:29] - Application closed by user.
 2026-07-22 13:14:00,163 - ERROR - [logger.py:34] - Error loading database: Expecting value: line 1 column 1 (char 0)
+2026-07-23 16:35:57,969 - ERROR - [logger.py:34] - Error loading database: Expecting value: line 1 column 1 (char 0)
+2026-07-23 16:36:43,792 - ERROR - [logger.py:34] - Error loading database: Expecting value: line 1 column 1 (char 0)
+2026-07-23 16:36:58,682 - WARNING - [logger.py:39] - Failed login attempt for username: 'Admain'
+2026-07-23 16:36:58,682 - ERROR - [logger.py:34] - Application terminated due to invalid login.
+2026-07-23 16:38:03,121 - ERROR - [logger.py:34] - Error loading database: Expecting value: line 1 column 1 (char 0)
+2026-07-23 16:38:10,280 - INFO - [logger.py:29] - Admin 'admin' logged in successfully.
+2026-07-23 16:39:12,040 - INFO - [logger.py:29] - Added new student: stu0331 - Arfath E
+2026-07-23 16:41:00,976 - INFO - [logger.py:29] - Admin 'admin' logged in successfully.
+2026-07-23 16:42:29,607 - INFO - [logger.py:29] - Added new student: Stu0332 - Priya D
+2026-07-23 16:43:34,197 - INFO - [logger.py:29] - Deleted student: stu0331
+2026-07-23 16:43:49,373 - INFO - [logger.py:29] - Deleted student: Stu0332
+2026-07-23 16:45:15,297 - INFO - [logger.py:29] - Application closed by user.
+2026-07-23 16:46:09,243 - INFO - [logger.py:29] - Admin 'admin' logged in successfully.
+2026-07-23 16:46:58,927 - INFO - [logger.py:29] - Added new student: STU001 - Arfath E
+2026-07-23 16:47:41,641 - INFO - [logger.py:29] - Added new student: STU002 - Priya D
+2026-07-23 16:48:38,494 - INFO - [logger.py:29] - Added new student: STU003 - NaveenKumar KK
+2026-07-23 16:49:53,873 - INFO - [logger.py:29] - Added new student: STU004 - Rahul K
+2026-07-23 16:51:01,609 - INFO - [logger.py:29] - Added new student: STU005 - Priya S
+2026-07-23 16:52:16,190 - INFO - [logger.py:29] - Updated student record: STU005
+2026-07-23 16:52:35,666 - INFO - [logger.py:29] - Deleted student: STU005
+2026-07-23 16:52:51,470 - INFO - [logger.py:29] - Updated attendance for STU001 to 75.0%
+2026-07-23 16:53:04,684 - INFO - [logger.py:29] - Updated GPA for STU001 to 0.3
+2026-07-23 16:53:28,081 - INFO - [logger.py:29] - Added marks for student STU002: Physics = 85.0
+2026-07-23 16:53:38,040 - INFO - [logger.py:29] - Students exported successfully to /home/arfath/Documents/visual studio/CODEVEDX/Student-Management-System-Pro/exports/students_20260723_165338.csv
+2026-07-23 16:53:42,011 - INFO - [logger.py:29] - Database backed up successfully to /home/arfath/Documents/visual studio/CODEVEDX/Student-Management-System-Pro/backups/backup_students_20260723_165342.json
+2026-07-23 16:53:51,904 - INFO - [logger.py:29] - Application closed by user.
+2026-07-23 16:59:31,980 - INFO - [logger.py:29] - Admin 'admin' logged in successfully.
+2026-07-23 16:59:41,318 - INFO - [logger.py:29] - Application closed by user.
+2026-07-23 17:00:27,665 - INFO - [logger.py:29] - Admin 'admin' logged in successfully.
+2026-07-23 17:01:09,992 - INFO - [logger.py:29] - Added new student: STU005 - Rahul K
+2026-07-23 17:02:24,758 - INFO - [logger.py:29] - Updated student record: STU005
+2026-07-23 17:02:34,521 - INFO - [logger.py:29] - Deleted student: STU005
+2026-07-23 17:02:46,168 - INFO - [logger.py:29] - Updated GPA for STU001 to 0.3
+2026-07-23 17:03:02,013 - INFO - [logger.py:29] - Added marks for student STU001: Physics = 75.0
+2026-07-23 17:03:10,240 - INFO - [logger.py:29] - Students exported successfully to /home/arfath/Documents/visual studio/CODEVEDX/Student-Management-System-Pro/exports/students_20260723_170310.csv
+2026-07-23 17:03:14,797 - INFO - [logger.py:29] - Database backed up successfully to /home/arfath/Documents/visual studio/CODEVEDX/Student-Management-System-Pro/backups/backup_students_20260723_170314.json
+2026-07-23 17:03:20,564 - INFO - [logger.py:29] - Application closed by user.
+2026-07-23 17:12:34,348 - INFO - [logger.py:29] - Admin 'admin' logged in successfully.
+2026-07-23 17:13:11,178 - INFO - [logger.py:29] - Added new student: STU006 - ARFATH E
+2026-07-23 17:13:54,393 - INFO - [logger.py:29] - Updated student record: STU006
+2026-07-23 17:14:25,694 - INFO - [logger.py:29] - Deleted student: STU006
+2026-07-23 17:14:38,219 - INFO - [logger.py:29] - Updated attendance for STU001 to 85.0%
+2026-07-23 17:14:48,906 - INFO - [logger.py:29] - Updated GPA for STU001 to 0.3
+2026-07-23 17:15:02,158 - INFO - [logger.py:29] - Added marks for student STU001: MATHS = 85.0
+2026-07-23 17:15:08,855 - INFO - [logger.py:29] - Students exported successfully to /home/arfath/Documents/visual studio/CODEVEDX/Student-Management-System-Pro/exports/students_20260723_171508.csv
+2026-07-23 17:15:10,491 - INFO - [logger.py:29] - Database backed up successfully to /home/arfath/Documents/visual studio/CODEVEDX/Student-Management-System-Pro/backups/backup_students_20260723_171510.json
+2026-07-23 17:15:14,189 - INFO - [logger.py:29] - Application closed by user.
+2026-07-23 17:16:51,410 - INFO - [logger.py:29] - Admin 'admin' logged in successfully.
+2026-07-23 17:16:58,261 - INFO - [logger.py:29] - Application closed by user.
+2026-07-23 17:19:44,016 - INFO - [logger.py:29] - Admin 'admin' logged in successfully.
+2026-07-23 17:23:29,702 - INFO - [logger.py:29] - Admin 'admin' logged in successfully.
+2026-07-23 17:25:33,977 - INFO - [logger.py:29] - Application closed by user.
